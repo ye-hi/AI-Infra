@@ -1,0 +1,322 @@
+{
+  "main": {
+    "id": "49d643dbfbbd66c6",
+    "type": "split",
+    "children": [
+      {
+        "id": "3f6ec946ee02cee6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "70f664db7555a9b5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "智算/AI系统原理与架构/多模态推理/QWEN/Qwen2.5-VL 模型架构.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Qwen2.5-VL 模型架构"
+            }
+          },
+          {
+            "id": "bce22f1de0015075",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Models/语音模型架构.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "语音模型架构"
+            }
+          },
+          {
+            "id": "df1085bcd1315fd7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "go语言笔记.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "go语言笔记"
+            }
+          },
+          {
+            "id": "643146473e59514f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "集群管理/AIBrix/AIBrix Autoscaler.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AIBrix Autoscaler"
+            }
+          },
+          {
+            "id": "6c9d5579eeb900f8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "智算/AI Infra MOC.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AI Infra MOC"
+            }
+          },
+          {
+            "id": "9dca3f8d15a0c5ff",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ViT.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ViT"
+            }
+          },
+          {
+            "id": "3d23d1d25439559f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "什么是SDK.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "什么是SDK"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f52eee68251d70b8",
+    "type": "split",
+    "children": [
+      {
+        "id": "4838b84068daa9f8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "13cffc34c06122f8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "6a3fc9654bf6c5e4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "9da4a7f563f2dbe8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "41b2a3535c53daec",
+    "type": "split",
+    "children": [
+      {
+        "id": "b630f85d6c3478e9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6243110f9443b0a3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "智算/AI系统原理与架构/多模态推理/QWEN/QWEN.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "QWEN 的反向链接列表"
+            }
+          },
+          {
+            "id": "c65e35b727c54048",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "智算/AI系统原理与架构/多模态推理/QWEN/QWEN.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "QWEN 的出链列表"
+            }
+          },
+          {
+            "id": "3e660b664c68c387",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "9e7991e4bda67dd3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "智算/AI系统原理与架构/多模态推理/QWEN/QWEN.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "QWEN 的大纲"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "obsidian-kanban:创建新看板": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-advanced-slides:Show Slide Preview": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false
+    }
+  },
+  "active": "6c9d5579eeb900f8",
+  "lastOpenFiles": [
+    "01-Foundations/基础概念理解.md",
+    "智算/AI Infra MOC.md",
+    "智算/算子/核函数执行全流程分解.md",
+    "mermaid-diagram-2026-02-25-143038.png",
+    "智算/AI系统原理与架构/互联技术/NVLINK.md",
+    "智算/AI系统原理与架构/多模态推理/为什么批处理策略可以提高core的利用率.md",
+    "Pasted image 20260224160646.png",
+    "Pasted image 20260224160616.png",
+    "Pasted image 20260224154258.png",
+    "Pasted image 20260224152838.png",
+    "01-Foundations",
+    "智算/多模态大模型推理MOC.md",
+    "集群管理/AIBrix/AIBrix KVCache Offloading Framework.md",
+    "集群管理/AIBrix/AIBrix Autoscaler.md",
+    "集群管理/AIBrix/AIBrix Router.md",
+    "集群管理/AIBrix/AIBrix-strom service.md",
+    "集群管理/AIBrix/AIBrix Architecture.md",
+    "mermaid-diagram-2026-02-06-145324 2.png",
+    "mermaid-diagram-2026-02-06-145438.png",
+    "mermaid-diagram-2026-02-06-145324 1.png",
+    "mermaid-diagram-2026-02-06-145324.png",
+    "aibrix-architecture-v1.jpeg",
+    "集群管理/AIBrix/AIBrix——key feature.md",
+    "Models/语音模型架构.md",
+    "集群管理/AIBrix",
+    "集群管理",
+    "go语言笔记.md",
+    "ViT.md",
+    "Models/多模态架构.md",
+    "Resources/MLPerf Inference Results.md",
+    "智算/docker.md",
+    "智算/K8s.md",
+    "什么是SDK.md",
+    "项目报告.pdf.md",
+    "阶段1.md",
+    "[什么是SDK.md",
+    "模型下载与配置.md",
+    "Models/统一多模态表示.md",
+    "论文-Qwen-VL.md",
+    "2509.17765v1.pdf",
+    "Untitled.pdf",
+    "Resources",
+    "Deployment/Unstructured ",
+    "Deployment/LangChain ",
+    "Deployment",
+    "Optimization",
+    "智算/AI系统原理与架构/多模态推理/QWEN/未命名.canvas",
+    "智算/AI系统原理与架构/多模态推理/未命名.canvas",
+    "智算/transformer/未命名.canvas",
+    "Excalidraw/未命名.canvas",
+    "未命名 3.canvas",
+    "未命名.canvas",
+    "未命名 2.canvas",
+    "未命名 1.canvas"
+  ]
+}

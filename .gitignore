@@ -1,0 +1,14 @@
+
+# Obsidian 插件源码（包含示例密钥，不应提交）
+.obsidian/plugins/*/main.js
+.obsidian/plugins/*/styles.css
+.obsidian/plugins/*/manifest.json
+
+# 或更彻底：忽略所有插件目录（推荐）
+.obsidian/plugins/
+
+# Obsidian 缓存与工作区
+.obsidian/cache/
+.obsidian/workspaces/
+.obsidian/workspace.json
+.obsidian/plugins/
